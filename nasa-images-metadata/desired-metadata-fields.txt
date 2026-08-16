@@ -1,0 +1,15 @@
+# Image Metadata Field Names
+
+"AVAIL:Title": "Spaceship Earth"
+
+"AVAIL:Description": "art002e008487 (April 4, 2026) - NASA astronaut and Artemis II mission specialist Christina Koch peers out of one of the Orion spacecraft's main cabin windows, looking back at Earth, as the crew travels towards the Moon."
+
+"EXIF:Model": "NIKON D5"
+
+"EXIF:FocalLength": "14.0 mm"
+
+"EXIF:ExposureTime": "1/180"
+
+"EXIF:ApertureValue": 2.8
+
+"EXIF:ISO": 20
